@@ -31,7 +31,7 @@ The bot is structured into three main components:
    # In PowerShell
    $env:LLM_PROVIDER="openrouter"
    $env:LLM_API_KEY="your-openrouter-api-key"
-   $env:LLM_MODEL=openai/gpt-4o-mini
+   $env:LLM_MODEL="openai/gpt-4o-mini"
    ```
 
 3. Start the bot:
