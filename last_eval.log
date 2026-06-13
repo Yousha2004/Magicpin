@@ -1,0 +1,110 @@
+
+[95m[1m======================================================================[0m
+[95m[1m                  magicpin AI Challenge â€” LLM Judge                   [0m
+[95m[1m======================================================================[0m
+
+[94m[INFO][0m LLM Provider: Gemini (gemini-2.0-flash)
+[94m[INFO][0m Testing LLM connection...
+\n  [WARN] Rate limit hit. Retrying in 4s...
+\n  [WARN] Rate limit hit. Retrying in 8s...
+\n  [WARN] Rate limit hit. Retrying in 16s...
+\n  [WARN] Rate limit hit. Retrying in 32s...
+[91m[FAIL][0m LLM connection failed: HTTP Error 429: Too Many Requests
+[94m[INFO][0m Check your API key and internet connection
+
+[95m[1m======================================================================[0m
+[95m[1m                     LLM JUDGE â€” FULL_EVALUATION                      [0m
+[95m[1m======================================================================[0m
+
+[94m[INFO][0m Bot: http://localhost:8080
+[94m[INFO][0m LLM: Gemini (gemini-2.0-flash)
+[94m[INFO][0m Loaded: 5 categories, 10 merchants, 25 triggers
+
+[96m[1m--- WARMUP ---[0m
+
+[92m[PASS][0m healthz (2026ms)
+[92m[PASS][0m metadata â€” Team: Vera Reborn, Model: gemini-2.0-flash
+
+[96m[1m--- CONTEXT PUSH ---[0m
+
+  [FAIL] category/dentists
+  [FAIL] category/gyms
+  [FAIL] category/pharmacies
+  [FAIL] category/restaurants
+  [FAIL] category/salons
+  [FAIL] merchant/001
+  [FAIL] merchant/002
+  [FAIL] merchant/003
+  [FAIL] merchant/004
+  [FAIL] merchant/005
+
+[96m[1m--- FULL EVALUATION ---[0m
+
+[92m[PASS][0m All contexts pushed
+
+[96m[1m--- SCORING COMPOSITIONS ---[0m
+
+[94m[INFO][0m Batch 1: 0 actions (2016ms)
+[94m[INFO][0m Batch 2: 0 actions (2033ms)
+[94m[INFO][0m Batch 3: 0 actions (2017ms)
+[94m[INFO][0m Batch 4: 0 actions (2031ms)
+[94m[INFO][0m Batch 5: 5 actions (3409ms)
+[35m[LLM][0m Analyzing message...
+\n  [WARN] Rate limit hit. Retrying in 4s...
+\n  [WARN] Rate limit hit. Retrying in 8s...
+\n  [WARN] Rate limit hit. Retrying in 16s...
+\n  [WARN] Rate limit hit. Retrying in 32s...
+[93m[WARN][0m LLM error: HTTP Error 429: Too Many Requests
+
+C:\Users\razay\Downloads\magicpin-ai-challenge\judge_simulator.py:446: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "payload": payload, "delivered_at": datetime.utcnow().isoformat() + "Z"
+C:\Users\razay\Downloads\magicpin-ai-challenge\judge_simulator.py:451: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "now": datetime.utcnow().isoformat() + "Z", "available_triggers": triggers
+Traceback (most recent call last):
+  File "C:\Users\razay\Downloads\magicpin-ai-challenge\judge_simulator.py", line 559, in score
+  File "C:\Users\razay\Downloads\magicpin-ai-challenge\judge_simulator.py", line 246, in complete
+    base_delay = 4
+                ^^
+  File "C:\Users\razay\Downloads\magicpin-ai-challenge\judge_simulator.py", line 241, in complete
+  File "C:\Users\razay\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\razay\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 493, in open
+    response = meth(req, response)
+  File "C:\Users\razay\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\razay\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\razay\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Users\razay\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Too Many Requests
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\razay\Downloads\magicpin-ai-challenge\judge_simulator.py", line 992, in <module>
+    print_info("Check your API key and internet connection")
+    ^^
+  File "C:\Users\razay\Downloads\magicpin-ai-challenge\judge_simulator.py", line 986, in main
+    print_success("LLM connected successfully")
+      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\razay\Downloads\magicpin-ai-challenge\judge_simulator.py", line 646, in run
+    "hostile": self._hostile,
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\razay\Downloads\magicpin-ai-challenge\judge_simulator.py", line 854, in _full
+    data, err, lat = self.client.tick(batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\razay\Downloads\magicpin-ai-challenge\judge_simulator.py", line 869, in _score_and_display
+    """Score an action and display results."""
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\razay\Downloads\magicpin-ai-challenge\judge_simulator.py", line 563, in score
+    Send As: {action.get('send_as', 'vera')}
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\razay\Downloads\magicpin-ai-challenge\judge_simulator.py", line 594, in _fallback_score
+    hint=data.get("hint", "")
+       ^^
+NameError: name 're' is not defined. Did you forget to import 're'?

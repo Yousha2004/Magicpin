@@ -1,0 +1,141 @@
+{
+  "messages_scored": 25,
+  "avg_specificity": 3,
+  "avg_category_fit": 5,
+  "avg_merchant_fit": 5,
+  "avg_decision_quality": 5,
+  "avg_engagement": 5,
+  "avg_penalties": 0.0,
+  "final_score": 23,
+  "final_score_pct": 46.0,
+  "per_category_metrics": {
+    "dentists": {
+      "count": 7,
+      "avg_specificity": 3.0,
+      "avg_category_fit": 5.0,
+      "avg_merchant_fit": 5.0,
+      "avg_decision_quality": 5.0,
+      "avg_engagement": 5.0,
+      "avg_penalties": 0.0
+    },
+    "salons": {
+      "count": 5,
+      "avg_specificity": 3.0,
+      "avg_category_fit": 5.0,
+      "avg_merchant_fit": 5.0,
+      "avg_decision_quality": 5.0,
+      "avg_engagement": 5.0,
+      "avg_penalties": 0.0
+    },
+    "restaurants": {
+      "count": 4,
+      "avg_specificity": 3.0,
+      "avg_category_fit": 5.0,
+      "avg_merchant_fit": 5.0,
+      "avg_decision_quality": 5.0,
+      "avg_engagement": 5.0,
+      "avg_penalties": 0.0
+    },
+    "gyms": {
+      "count": 5,
+      "avg_specificity": 3.0,
+      "avg_category_fit": 5.0,
+      "avg_merchant_fit": 5.0,
+      "avg_decision_quality": 5.0,
+      "avg_engagement": 5.0,
+      "avg_penalties": 0.0
+    },
+    "pharmacies": {
+      "count": 4,
+      "avg_specificity": 3.0,
+      "avg_category_fit": 5.0,
+      "avg_merchant_fit": 5.0,
+      "avg_decision_quality": 5.0,
+      "avg_engagement": 5.0,
+      "avg_penalties": 0.0
+    }
+  },
+  "failed_scenarios": [],
+  "top_deductions": [
+    {
+      "merchant_id": "m_001_drmeera_dentist_delhi",
+      "trigger_id": "trg_001_research_digest_dentists",
+      "category": "dentists",
+      "total": 23,
+      "specificity": 3,
+      "category_fit": 5,
+      "merchant_fit": 5,
+      "decision_quality": 5,
+      "engagement": 5,
+      "penalties": 0,
+      "body_snippet": "Hi Meera, Vera here. Quick update on your research digest \u2014 reply when you have a moment.",
+      "hint": "LLM scoring failed - using basic heuristics",
+      "penalty_reasons": []
+    },
+    {
+      "merchant_id": "m_001_drmeera_dentist_delhi",
+      "trigger_id": "trg_002_compliance_dci_radiograph",
+      "category": "dentists",
+      "total": 23,
+      "specificity": 3,
+      "category_fit": 5,
+      "merchant_fit": 5,
+      "decision_quality": 5,
+      "engagement": 5,
+      "penalties": 0,
+      "body_snippet": "Hi Meera, Vera here. Quick update on your regulation change \u2014 reply when you have a moment.",
+      "hint": "LLM scoring failed - using basic heuristics",
+      "penalty_reasons": []
+    },
+    {
+      "merchant_id": "m_001_drmeera_dentist_delhi",
+      "trigger_id": "trg_003_recall_due_priya",
+      "category": "dentists",
+      "total": 23,
+      "specificity": 3,
+      "category_fit": 5,
+      "merchant_fit": 5,
+      "decision_quality": 5,
+      "engagement": 5,
+      "penalties": 0,
+      "body_snippet": "Hi Meera, Vera here. Quick update on your recall due \u2014 reply when you have a moment.",
+      "hint": "LLM scoring failed - using basic heuristics",
+      "penalty_reasons": []
+    },
+    {
+      "merchant_id": "m_002_bharat_dentist_mumbai",
+      "trigger_id": "trg_004_perf_dip_bharat",
+      "category": "dentists",
+      "total": 23,
+      "specificity": 3,
+      "category_fit": 5,
+      "merchant_fit": 5,
+      "decision_quality": 5,
+      "engagement": 5,
+      "penalties": 0,
+      "body_snippet": "Hi Bharat, Vera here. Quick update on your perf dip \u2014 reply when you have a moment.",
+      "hint": "LLM scoring failed - using basic heuristics",
+      "penalty_reasons": []
+    },
+    {
+      "merchant_id": "m_002_bharat_dentist_mumbai",
+      "trigger_id": "trg_005_renewal_due_bharat",
+      "category": "dentists",
+      "total": 23,
+      "specificity": 3,
+      "category_fit": 5,
+      "merchant_fit": 5,
+      "decision_quality": 5,
+      "engagement": 5,
+      "penalties": 0,
+      "body_snippet": "Hi Bharat, Vera here. Quick update on your renewal due \u2014 reply when you have a moment.",
+      "hint": "LLM scoring failed - using basic heuristics",
+      "penalty_reasons": []
+    }
+  ],
+  "llm_metrics": {
+    "requests": 26,
+    "rate_limit_events": 78,
+    "retries": 78
+  }
+}
