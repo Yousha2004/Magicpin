@@ -29,8 +29,9 @@ The bot is structured into three main components:
 2. Set your LLM provider and API key:
    ```bash
    # In PowerShell
-   $env:LLM_PROVIDER="gemini"
-   $env:LLM_API_KEY="your-gemini-api-key"
+   $env:LLM_PROVIDER="openrouter"
+   $env:LLM_API_KEY="your-openrouter-api-key"
+   $env:LLM_MODEL=openai/gpt-4o-mini
    ```
 
 3. Start the bot:
